@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "2.3.5",
-  "apkUrl": "https://raw.githubusercontent.com/dsphotoarts/david-launcher-releases/main/David-Launcher-v2.3.5-Stable.apk",
-  "sha256": "3c8439ef4cafd960522c952c4059d43c8d91e345b20d5a37b9f1c98c3d771d67",
-  "notes": "Home lebih ringan dengan pemuatan aplikasi di latar belakang, cache ikon terbatas, pemakaian ulang wallpaper, jam hemat daya, dan perbaikan navigasi Back. Pasang langsung tanpa uninstall."
+  "versionCode": 37,
+  "versionName": "2.3.6",
+  "apkUrl": "https://raw.githubusercontent.com/dsphotoarts/david-launcher-releases/main/David-Launcher-v2.3.6-Alkitab.apk",
+  "sha256": "cc4feb4153ea29c4d02a6db4b1c9a5f2908dce4671c8a5dfb8047f2b8ba75377",
+  "notes": "Ketuk kartu ayat emas di Home untuk membaca dua pasal Perjanjian Baru TSI setiap hari secara offline. Mulai Matius 1–2, dengan 145 referensi ayat emas bergilir."
 }
