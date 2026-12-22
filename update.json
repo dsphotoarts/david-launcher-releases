@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "2.3.4",
-  "apkUrl": "https://raw.githubusercontent.com/dsphotoarts/david-launcher-releases/main/David-Launcher-v2.3.4-Favorite-Folders.apk",
-  "sha256": "3f252c1556d88e2a605faa9faf4a1e7e2296771e39f361e102183952fdd9aec0",
-  "notes": "Folder Favorit di Home. Tekan lama ikon aplikasi untuk memindahkannya ke folder. Ketuk folder untuk membuka, atau tekan lama folder untuk mengatur isi, mengganti nama, dan menghapusnya."
+  "versionCode": 36,
+  "versionName": "2.3.5",
+  "apkUrl": "https://raw.githubusercontent.com/dsphotoarts/david-launcher-releases/main/David-Launcher-v2.3.5-Stable.apk",
+  "sha256": "3c8439ef4cafd960522c952c4059d43c8d91e345b20d5a37b9f1c98c3d771d67",
+  "notes": "Home lebih ringan dengan pemuatan aplikasi di latar belakang, cache ikon terbatas, pemakaian ulang wallpaper, jam hemat daya, dan perbaikan navigasi Back. Pasang langsung tanpa uninstall."
 }
