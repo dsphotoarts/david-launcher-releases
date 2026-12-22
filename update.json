@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "2.3.6",
-  "apkUrl": "https://raw.githubusercontent.com/dsphotoarts/david-launcher-releases/main/David-Launcher-v2.3.6-Alkitab.apk",
-  "sha256": "cc4feb4153ea29c4d02a6db4b1c9a5f2908dce4671c8a5dfb8047f2b8ba75377",
-  "notes": "Ketuk kartu ayat emas di Home untuk membaca dua pasal Perjanjian Baru TSI setiap hari secara offline. Mulai Matius 1–2, dengan 145 referensi ayat emas bergilir."
+  "versionCode": 38,
+  "versionName": "2.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/dsphotoarts/david-launcher-releases/main/David-Launcher-v2.4.0-Folders.apk",
+  "sha256": "e2876812da1bd9183a7aca7d096d64dc4ae046ebbe2267759f11978df987d47e",
+  "notes": "Folder 3 kolom. Tahan aplikasi di Home, seret ke folder, lalu lepaskan. Aktifkan kunci favorit atau geser kiri untuk XList di Pengaturan → Favorit & gestur."
 }
