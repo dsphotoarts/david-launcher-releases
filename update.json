@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "2.5.1",
-  "apkUrl": "https://raw.githubusercontent.com/dsphotoarts/david-launcher-releases/main/David-Launcher-v2.5.1-Reading-Bookmark.apk",
-  "sha256": "06b92001fdfa43a1bfa245f8b0059746c6f00fd6937e1f8571ff3a9102d0fb66",
-  "notes": "Penanda bacaan Alkitab: ketuk nomor ayat untuk menyimpan posisi terakhir. Buka ulang untuk lompat ke penanda; lanjut bacaan sebelumnya jika hari berganti. Penanda tersimpan offline dan ikut backup pengaturan."
+  "versionCode": 41,
+  "versionName": "2.5.2",
+  "apkUrl": "https://raw.githubusercontent.com/dsphotoarts/david-launcher-releases/main/David-Launcher-v2.5.2-Reading-Contrast.apk",
+  "sha256": "05b136985b34392dbb855749287f0ec1ed12cfa0e23e64c982e6f06b3cd258b2",
+  "notes": "Perbaikan kontras tombol Lompat ke penanda, Lanjut bacaan terakhir dan Tutup pada layar Alkitab: warna hijau gelap dengan teks putih, tanpa warna putih bawaan tema HyperOS. Penanda ayat tetap tersimpan."
 }
