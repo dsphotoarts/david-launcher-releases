@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "2.5.0",
-  "apkUrl": "https://raw.githubusercontent.com/dsphotoarts/david-launcher-releases/main/David-Launcher-v2.5.0-Smart.apk",
-  "sha256": "ecb6b34e6f54fc26670bbd7a99ec6a775863ccbf00509c4c08a742e59a429bb3",
-  "notes": "Smart Search: cari WA, XL, kamera, katalog, TANARA, NADA atau hitung 125*35000. Favorit pintar mengikuti waktu dan kebiasaan di HP. Folder, Bacaan Alkitab, wallpaper dan data lama tetap tersimpan."
+  "versionCode": 40,
+  "versionName": "2.5.1",
+  "apkUrl": "https://raw.githubusercontent.com/dsphotoarts/david-launcher-releases/main/David-Launcher-v2.5.1-Reading-Bookmark.apk",
+  "sha256": "06b92001fdfa43a1bfa245f8b0059746c6f00fd6937e1f8571ff3a9102d0fb66",
+  "notes": "Penanda bacaan Alkitab: ketuk nomor ayat untuk menyimpan posisi terakhir. Buka ulang untuk lompat ke penanda; lanjut bacaan sebelumnya jika hari berganti. Penanda tersimpan offline dan ikut backup pengaturan."
 }
