@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "2.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/dsphotoarts/david-launcher-releases/main/David-Launcher-v2.4.0-Folders.apk",
-  "sha256": "e2876812da1bd9183a7aca7d096d64dc4ae046ebbe2267759f11978df987d47e",
-  "notes": "Folder 3 kolom. Tahan aplikasi di Home, seret ke folder, lalu lepaskan. Aktifkan kunci favorit atau geser kiri untuk XList di Pengaturan → Favorit & gestur."
+  "versionCode": 39,
+  "versionName": "2.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/dsphotoarts/david-launcher-releases/main/David-Launcher-v2.5.0-Smart.apk",
+  "sha256": "ecb6b34e6f54fc26670bbd7a99ec6a775863ccbf00509c4c08a742e59a429bb3",
+  "notes": "Smart Search: cari WA, XL, kamera, katalog, TANARA, NADA atau hitung 125*35000. Favorit pintar mengikuti waktu dan kebiasaan di HP. Folder, Bacaan Alkitab, wallpaper dan data lama tetap tersimpan."
 }
